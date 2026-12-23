@@ -1,0 +1,49 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Systems Practice</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="questions.js"></script>
+  <script defer src="midterm-extensions.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="workspace">
+    <aside class="sidebar" aria-label="Practice navigation">
+      <div class="brand"><span class="brand-icon" aria-hidden="true">∑</span><div>Systems Practice<small>Mathematical Theory of Systems</small></div></div>
+      <nav id="navigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="storage"><span></span><span id="storage-status">Progress saved on this browser</span></div>
+      </div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <div id="location"></div>
+        <button type="button" class="quiet" id="guide-button">How to play</button>
+      </header>
+      <section id="screen" class="screen" aria-label="Current activity"></section>
+    </main>
+  </div>
+  <dialog id="guide">
+    <form method="dialog"><button class="quiet close" aria-label="Close guide">✕</button></form>
+    <h2>How to play</h2>
+    <p>Choose an answer and write your reasoning. Checking an answer scores the conclusion and reveals a worked solution. Compare your reasoning with the proof criterion and mark it complete if it meets the criterion.</p>
+    <p>Difficulty runs from Mid through Hard and Harder to Hardest. Each question includes an interactive visualization. After you check an answer, move through the guided solution one step at a time or reveal all steps together.</p>
+    <p>Use the subject links in the sidebar to browse the complete question bank. Each subject page has a difficulty overview, solution links that open on demand, and references into the previous notes. The notes PDF stays local and is not included in this public site. Optional video searches need internet access.</p>
+    <p>The mock exam gives you five written questions for 20 points each, with an elapsed timer. The solutions and self-marking rubric appear after submission.</p>
+    <p>The question formats come from the supplied midterm. Some original wording was reconstructed, so sign and domain changes here are practice variants. Mock scores are self-assessed.</p>
+  </dialog>
+  <dialog id="submit-dialog" aria-labelledby="submit-title">
+    <h2 id="submit-title">Submit this mock?</h2>
+    <p id="submit-message"></p>
+    <form method="dialog" class="actions">
+      <button class="secondary" value="continue" autofocus>Keep working</button>
+      <button class="primary" value="submit">Submit with blanks</button>
+    </form>
+  </dialog>
+  <noscript>Enable JavaScript in your browser to use Systems Practice.</noscript>
+</body>
+</html>
